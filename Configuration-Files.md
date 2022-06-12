@@ -8,7 +8,7 @@ The `config.json` file is a JSON file with the following structure (make sure yo
 
 ```json
 {
-    // itch.io API key
+    // itch.io API key - https://github.com/DragoonAethis/itch-dl/wiki/API-Keys
     "api_key": "UeqKR3nBrVCxM32qt....Ga0FH2TwwbDPIDhseFZ"
 }
 ```
