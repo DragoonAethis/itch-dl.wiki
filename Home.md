@@ -1,0 +1,1 @@
+Welcome to the itch-dl wiki!
