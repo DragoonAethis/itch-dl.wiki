@@ -27,6 +27,13 @@ The `config.json` file has the following structure (everything except the `api_k
     // WARN: Setting this too high may impact itch.io performance. Be reasonable.
     "parallel": 1,
 
+    // Filter downloaded files by the target platform (does not affect non-executable downloads):
+    "filter_files_platform": ["windows", "linux"],
+
+    // Filter downloaded files by their type - types defined by the uploader
+    // See https://github.com/DragoonAethis/itch-dl/wiki/Upload-Types-and-Traits
+    "filter_files_type": ["default", "documentation", "book"],
+
     // Filter downloaded files with a shell-style glob (entire file name must match, unmatched files are skipped)
     "filter_files_glob": "game_name_*_mac.dmg",
 
@@ -34,6 +41,12 @@ The `config.json` file has the following structure (everything except the `api_k
     // This is a JSON string - use a double backslash to produce a single backslash in your pattern!
     // Use https://regex101.com/ -> Python flavor to test your patterns first
     "filter_files_regex": "dwarf_fortress_[\\d_]+_windows\\.zip",
+
+    // Filter downloaded itch URLs with a shell-style glob (entire URL name must match, unmatched URLs are skipped)
+    "filter_urls_glob": "https://terrycavanagh.itch.io/*",
+
+    // Filter downloaded itch URLs with a Python regex (entire URL must match, same rules as above)
+    "filter_urls_regex": "https://.*\\.itch\\.io/.*",
 
     // Use verbose logging by default
     "verbose": true
