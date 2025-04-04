@@ -6,6 +6,7 @@ All files uploaded on itch.io have a **type** and a list of **traits** (which ca
 Most are self-descriptive:
 
 - `default`: Executables.
+- `html`: Web player contents.
 - `documentation`: Documentation or Instructions.
 - `book`: Book or Document.
 - `soundtrack`
