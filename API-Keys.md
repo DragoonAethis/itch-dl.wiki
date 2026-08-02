@@ -24,7 +24,7 @@ In all browsers, open dev tools with F12, Ctrl-Shift-I or Menu -> more Tools -> 
 
 In Firefox:
 
-<img width="1177" height="230" alt="image" src="https://github.com/user-attachments/assets/b6f2be70-f720-4e25-bced-cc041e05a010" />
+<img width="1021" height="230" alt="image" src="https://github.com/user-attachments/assets/7cebf1fb-9fe9-4013-8d08-1a3d8a7fedf7" />
 
 In Chrome, Chromium, Edge, Brave, Opera, Vivaldi and Helium (UI might look a little different):
 
