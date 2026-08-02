@@ -7,4 +7,7 @@ Unfortunately, itch-dl is unable to pass that page automatically, but:
 - Pass the clearance as the `--cf-clearance` flag or set it in the `cf_clearance` [config value](https://github.com/DragoonAethis/itch-dl/wiki/Configuration-Files).
 - Grab your [web browser's user agent](https://wtfismyip.com/headers) and set it with `--user-agent` or the `user_agent` [config value](https://github.com/DragoonAethis/itch-dl/wiki/Configuration-Files).
 
-Note: Cloudflare cookies are short-lived and you may have to pass the challenge again after a few hours.
+Warnings:
+
+- Do **NOT** pass the Cloudflare clearance unless you are actively being blocked.
+- Cloudflare cookies are short-lived and you may have to pass the challenge again after a few hours.
