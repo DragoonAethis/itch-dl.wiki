@@ -3,7 +3,7 @@ Occasionally, you might be hit with a Cloudflare verification page blocking itch
 Unfortunately, itch-dl is unable to pass that page automatically, but:
 
 - You can pass the challenge yourself in a web browser.
-- Copy the `cf_clearance` cookie using the same instructions as on the [API Keys](https://github.com/DragoonAethis/itch-dl/wiki/API-Keys) page.
+- Copy the `cf_clearance` cookie using the same instructions as on the [API Keys](https://github.com/DragoonAethis/itch-dl/wiki/API-Keys) page. (The cookie may start with a random string, not eyJ...)
 - Pass the clearance as the `--cf-clearance` flag or set it in the `cf_clearance` [config value](https://github.com/DragoonAethis/itch-dl/wiki/Configuration-Files).
 - Grab your [web browser's user agent](https://wtfismyip.com/headers) and set it with `--user-agent` or the `user_agent` [config value](https://github.com/DragoonAethis/itch-dl/wiki/Configuration-Files).
 
